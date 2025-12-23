@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .box{ border: 2px solid lightpink; padding: 20px;}
+        .parent{ display: grid;
+        grid-template-columns: repeat(4,1fr);
+        gap: 20px;
+        }
+       .a{ grid-row: 1/5;}
+       .b{ grid-column: 2/5;}
+       .c{grid-row: 2/4;}
+        .e{ grid-row: 2/4; grid-column: 4;}
+        .f{ grid-column: 2/5;}
+    </style>
+</head>
+<body>
+    <div class="parent">
+        <div class="box a">a</div>
+        <div class="box b">b</div>
+        <div class="box c"></div>
+        <div class="box d"></div>
+        <div class="box e">e</div>
+        <div class="box"></div>
+        <div class="box f">f</div>
+    </div>
+</body>
+</html>

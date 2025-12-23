@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>this is txt</h1>
+    <button onclick="document.querySelector('h1').innerHTML='sir'">change text</button>
+    <hr>
+    <img width="100" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQDRkxCWbySgANM08Wjnwe2gmNdUofhikYPLw&s">
+    <button onclick="document.querySelector('img').src='https://cdn.omlet.com/images/originals/breed_abyssinian_cat.jpg'">cat</button>
+
+    <hr>
+    <input type="password" name="" id="a"><button onclick="abc()" id="btn1">show</button>
+    <script>
+        function abc()
+        {
+            if( document.querySelector('#a').type=='password')
+        {
+            document.querySelector('#a').type='text';
+            document.querySelector('#btn1').innerHTML='hide'
+        }
+        else
+        {
+            document.querySelector('#a').type='password'
+            document.querySelector('#btn1').innerHTML='show'
+        }
+        }
+    </script>
+</body>
+</html>

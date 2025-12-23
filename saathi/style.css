@@ -1,0 +1,86 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap');
+
+body {
+    font-family: "Lato", sans-serif;
+}
+
+* {
+    margin: 0; padding: 0; box-sizing: border-box;
+}
+
+ul {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+
+}
+
+.container {
+    width: 1200px;
+    margin: auto;
+}
+
+.flex {
+    display: flex;
+}
+
+.jc {
+    justify-content: space-between;
+}
+
+.ai {
+    align-items: center;
+}
+
+.gap {
+    gap: 20px;
+}
+
+.p {
+    padding: 15px 0;
+    /* ya samma kantha garnu paro */
+}
+
+.top {
+    background: #000;
+    color: white;
+}
+
+.wrap {
+    flex-wrap: wrap;
+}
+
+.box {
+    width: 30%;
+    box-shadow: 0 0 3px 3px white;
+    padding: 20px;
+}
+
+.box img {
+    width: 100%;
+}
+
+.o {
+    overflow: hidden;
+}
+
+i {
+    color: white;
+}
+
+.bottom {
+    background: #967B4F;
+    color: white;
+}
+ul i{
+    color: rgba(181, 154, 0, 0.61);
+}
+h2{
+    color: rgba(181, 154, 0, 0.61);
+}
+
+button{
+    background-color: red; color: white;
+}

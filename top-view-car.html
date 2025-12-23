@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .a{ position: absolute;
+       animation: car 6s infinite;}
+
+        @keyframes car{ 
+            0%{left: 0; top: 0; transform: rotate(0deg) ;}
+             20%{left: 500px; top: 0; transform: rotate(0deg) ;}
+             25%{left: 500px; top: 0; transform: rotate(90deg) ;}
+             50%{left: 500px; top: 400px; transform: rotate(90deg) ;}
+             55%{left: 500px; top: 400px; transform: rotate(180deg) ;}
+              70%{left: 0; top: 400px; transform: rotate(180deg) ;}
+              75%{left: 0; top: 400px; transform: rotate(270deg) ;}
+               95%{left: 0; top: 0; transform: rotate(270deg) ;}
+               100%{left: 0; top: 0; transform: rotate(360deg) ;}
+
+        }
+    </style>
+</head>
+<body>
+    <div class="a">
+        <img width="60px" src="https://media.istockphoto.com/id/533725233/photo/generic-black-car-isolated-on-white.jpg?s=612x612&w=0&k=20&c=xstI--WLngATrhgEMs4IqYNO6aMX4kgLORn48lJYnYA=" alt="">
+    </div>
+    
+</body>
+</html>

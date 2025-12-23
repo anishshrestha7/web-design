@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>this is text</h1>
+    <button onclick="document.querySelector('h1').innerHTML='yaay!!!'">change text</button>
+    <hr>
+    <img width="200" src="https://pestworldcdn-dcf2a8gbggazaghf.z01.azurefd.net/media/561791/carpenter-ant4.jpg?width=1200&height=900&v=1d9ba6b38b9ada0" alt="">
+    <button onclick="document.querySelector('img').src='https://cms.bbcearth.com//sites/default/files/factfiles/2024-07/el2.jpg'">elephant</button>
+
+    <hr>
+    <input type="password" name="" id="a"><button onclick="abc()" id="btn1">show</button>
+    <script>
+        function abc()
+        {
+            if(document.querySelector('#a').type=='password')
+        {
+             document.querySelector('#a').type='text'
+             document.querySelector('#btn1').innerHTML='hide'
+        }
+        else
+        {
+             document.querySelector('#a').type='password'
+             document.querySelector('#btn1').innerHTML='show'
+
+
+        }
+        }
+    </script>
+</body>
+</html>

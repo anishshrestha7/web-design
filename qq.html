@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .main{ width: 600px; height: 60px; background: green; margin: 60px auto; position: relative;}
+        .main::before{ content: ''; border-bottom: 25px solid darkgreen; border-left: 25px solid transparent; left: 0; top: -25px;
+    position: absolute;}
+    .main::after{ content: ''; border-bottom: 25px solid transparent; border-left: 25px solid darkgreen; right: 0; bottom: -25px;
+    position: absolute;}
+
+    .secondary{ width: 600px; height: 60px; background: green; margin: 60px auto; position: relative;}
+        .secondary::before{ content: ''; border-bottom: 25px solid darkgreen; border-left: 25px solid transparent; left: 575px; top: -25px;
+    position: absolute;}
+    .secondary::after{ content: ''; border-bottom: 25px solid transparent; border-left: 25px solid darkgreen; right: 575px; bottom: -25px;
+    position: absolute;}
+    </style>
+</head>
+<body>
+    <div class="main"></div>
+    <div class="secondary"></div>
+</body>
+</html>

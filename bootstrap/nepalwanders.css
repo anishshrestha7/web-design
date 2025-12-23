@@ -1,0 +1,58 @@
+.hero {
+    height: 100vh;
+    background: url(https://nepalwanders.com/wp-content/uploads/2025/09/4-2.jpg);
+    background-size: cover;
+}
+
+.navbar-expand-lg .navbar-nav .nav-link {
+    color: #fff;
+    padding: 15px;
+}
+
+.tour img {
+    height: 240px;
+    object-fit: cover;
+
+}
+
+.tour p {
+    position: absolute;
+    bottom: 30px;
+    color: #fff;
+    text-align: center;
+    width: 100%;
+}
+
+.nav-pills .nav-link.active {
+    background: transparent;
+    color: khaki;
+    font-weight: bold;
+
+}
+
+.nav-pills .nav-link {
+    color: black;
+}
+
+.quote {
+    background: linear-gradient(rgba(0, 0, 0, 0.364), rgba(0, 0, 0, 0.562)), url(https://nepalwanders.com/wp-content/themes/nepalwanders/img/youtube.jpg);
+    background-size: cover;
+    height: 60vh;
+}
+
+.circle {
+    width: 120px;
+    height: 120px;
+    background: #fff;
+    border-radius: 50%;
+}
+.aaa{ border-radius: 50%;}
+li{ list-style: none;}
+ul{ color: white;}
+.flex{ display: flex; justify-content: space-between;}
+.bb{ border-bottom: 1px solid rgb(255, 255, 255);}
+.gap{
+    display: flex;
+    gap: 16px;
+}
+.mm{ text-align: center;}

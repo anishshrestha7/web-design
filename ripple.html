@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .ripple{ width: 100px; height: 100px; background: cyan; border-radius: 50%; margin: 160px; position: relative;}
+        .ripple::after, .ripple::before { content: ''; width: 100%; height: 100%; background: lightpink; position: absolute;
+    left: 0; top: 0; border-radius: 50%;}
+    .ripple::before { animation: ripple 2s infinite;}
+    .ripple::after { animation: ripple 1s infinite 1s;}
+    @keyframes ripple{ 
+        0%{ opacity: 1; transform: scale(1);}
+         100%{ opacity: 0; transform: scale(1.4);}
+    }
+    </style>
+</head>
+<body>
+    <div class="ripple"></div>
+</body>
+</html>

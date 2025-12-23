@@ -1,0 +1,59 @@
+.child{
+    border: 2px solid black;
+    padding: 30px;
+    /* width: 300px; */
+    width: 500px;
+
+}
+
+.parent{
+    background: pink;
+    display: flex;
+    /* flex inline-flex */
+    flex-direction: row;
+    /* row column row-reverse column-reverse */
+    flex-wrap: wrap;
+    /* no-wrap warp wrap-reverse */
+    height: 300px;
+    justify-content: center   ;
+
+    /* start end center space-between space-around space-evenly */
+    
+    align-items: stretch;
+    /* stretch start end center baseline */
+
+    align-content: start;
+    /* start end center space-between space-around space-evenly */
+}
+
+.con{
+    background: pink;
+    display: flex;
+    height: 450px;
+
+}
+
+.box{
+    border: 3px solid black;
+    padding: 30px;
+}
+
+.a{
+    flex-basis: 30px;
+    align-self: start;
+    order: 4;
+}
+.b{
+    flex-grow: 1;
+    align-self: center;
+    order: 3;
+}
+.c{
+    flex-grow: 2;
+    align-self: end;
+    order: 1;
+}
+
+.d{
+    order: 2;
+}

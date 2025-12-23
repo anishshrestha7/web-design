@@ -1,0 +1,15 @@
+ul
+{
+    list-style: none;
+}
+li{
+    display: inline;
+    a
+    {
+        color: lightpink;
+        &:hover
+        {
+            text-decoration: underline;
+        }
+    }
+}

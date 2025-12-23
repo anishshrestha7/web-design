@@ -1,0 +1,28 @@
+ul{
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+h1,h2,h3,h4,h5,h6{
+    font-weight: bold;
+}
+.aa{
+    padding: 15px;
+    border-radius: 20px;
+    position: relative;
+}
+.bb{
+    position: absolute;
+    top: 20px; right: 25px;
+}
+.cc
+{
+    width: 60px; height: 60px; border-radius: 50%;
+    margin-top:15px ; margin-left: 25px;
+
+}
+
+/* .dd{
+    background:linear-gradient(black,black), url(https://broadwayinfosys.com/uploads/testimonials/1764652245.jpg);
+    position: relative;
+} */

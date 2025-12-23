@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            padding: 0; margin: 0; box-sizing: border-box;
+        }
+
+        .main{
+            width: 300px; height: 300px; background: pink;
+            position: relative; margin: 100px;
+        }
+
+        .topbox, .rightbox, .bottombox, .leftbox {
+            position: absolute;  padding: 10px; width: 50px; height: 50px;
+            background: #000;
+        }
+        .topbox{ 
+          top: -30px; left: 150px; 
+        }
+
+        .rightbox{
+            bottom: -30px; left: 150px;
+        }
+        .bottombox{
+            right: -30px; top: 150px;
+        }
+        .leftbox{
+            left: -30px; top: 150px;
+        }
+    </style>
+</head>
+<body>
+    <div class="main">
+        <div class="topbox"></div>
+        <div class="rightbox"></div>
+        <div class="bottombox"></div>
+        <div class="leftbox"></div>
+    </div>
+    
+</body>
+</html>

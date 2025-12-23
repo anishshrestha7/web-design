@@ -1,0 +1,32 @@
+.box{
+    height: 100vh;
+    background-color: skyblue;
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgVfHORQFLyUf_rNove-xUmxIskDeMJ63REz_YIMQ6S0vCyQdkBvJos4igKspvCgpqnpy8h0xM--1uckzZIxDgyoHy37-MowkF-YzvVx8&s=10b);
+    background-repeat:no-repeat;
+    background-size: 100px auto;
+    background-position: left center;
+    background-attachment: fixed;
+}
+body{
+    height: 1900px;
+}
+
+.box1{
+    height: 50vh;
+    /* background-image: linear-gradient (red, green ,yellow); */
+        background-image: linear-gradient(to left ,red, green); 
+
+}
+
+.box2{
+    height: 90vh;
+    background-image: radial-gradient(lightgreen, green);
+}
+.box3{
+    height: 200vh;
+    background: linear-gradient(rgba(255, 0, 0, 0.363), rgba(0, 128, 0, 0.445)), url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgVfHORQFLyUf_rNove-xUmxIskDeMJ63REz_YIMQ6S0vCyQdkBvJos4igKspvCgpqnpy8h0xM--1uckzZIxDgyoHy37-MowkF-YzvVx8&s=10);
+     /* background-repeat: no-repeat; */
+     background-size: cover;
+
+    
+}

@@ -1,0 +1,9 @@
+.hero{
+    height: 100vh;
+    background: url(https://nepalwanders.com/wp-content/uploads/2025/09/4-1-2.jpg);
+    background-size: cover;
+}
+    .navbar-expand-lg .navbar-nav .nav-link{
+        color: white;
+        padding: 15px;
+    }

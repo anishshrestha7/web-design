@@ -1,0 +1,74 @@
+ @import url('https://fonts.googleapis.com/css2?family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+*{ margin: 0; padding: 0; box-sizing: border-box;}
+body{
+      font-family: "Open Sans", sans-serif;
+
+}
+h1,h2,h3,h4,h5,h6{
+      font-family: "Merriweather", serif;
+
+}
+ul{ list-style: none;}
+a{ text-decoration: none;}
+nav{ padding: 20px 25px; background: skyblue;
+color: white; display: flex; justify-content: space-between;
+}
+nav a{
+    color: white;
+}
+nav ul{
+    display: flex; gap: 20px;
+}
+.mobile{ display: none;}
+@media (max-width: 600px)
+/* after width is increased form 600 px it will not be seen */
+{
+    .mobile{ display: block;}
+    nav ul{ display: none;}
+}
+.hero{
+    padding: 100px;
+    text-align: center;
+    background: linear-gradient(black,rgba(0, 0, 0, 0.314)), url(https://www.shutterstock.com/image-vector/school-building-yellow-bus-on-260nw-2406829025.jpg);
+    background-size: cover;
+    background-position: center;
+    color: white;
+}
+body{
+    color: black;
+}
+.title{ text-align: center;}
+.py{ padding: 30px 0;}
+.flex{ 
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+} 
+.card{
+    padding: 20px;
+    text-align: center;
+    background: #fff;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    width: 300px;
+
+}
+.form{
+    width: 300px; margin: auto;
+    display: flex; flex-direction: column;
+    gap: 20px;
+}
+.form input{
+    padding: 10px; border: 1px solid rgb(231, 139, 139);
+    border-radius: 5px; width: 100%;
+}
+.btn{
+    background: blue; color: white;
+    padding: 5px;
+}
+footer{
+    background: khaki;
+    color: white;
+    text-align: center;
+
+}

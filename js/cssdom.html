@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .aa{ background: red; color: orange; font-size: 66px;}
+    </style>
+</head>
+<body>
+    <div class="demo">
+        <h1>this is demo</h1>
+    </div>
+    <button onclick="document.querySelector('.demo').style.display='none'">hide</button>
+    <button onclick="document.querySelector('.demo').style.display='block'">show</button>
+    <button onclick="document.querySelector('.demo').style.color='green'">color</button>
+    <button onclick="document.querySelector('.demo').style.background='yellow'">bg</button>
+    <button onclick="document.querySelector('.demo').style.fontSize='88px'">fs</button>
+    <button onclick="document.querySelector('.demo').style.marginLeft='190px'">margin-left</button>
+    <button onclick="document.querySelector('.demo').style.paddingTop='190px'">padding-top</button>
+
+
+    <button onclick="document.querySelector('.demo').classList.add('aa')">class add</button>
+    <button onclick="document.querySelector('.demo').classList.remove('aa')">class remove</button>
+    <button onclick="document.querySelector('.demo').classList.toggle('aa')">class toggle</button>
+
+
+
+    <button onclick="sabai()">All</button>
+    <script>
+        function sabai()
+        {
+            document.querySelector('.demo').style.color='red'
+            document.querySelector('.demo').style.background='orange'
+            document.querySelector('.demo').style.paddingLeft='200px'
+            document.querySelector('.demo').style.paddingTop='200px'
+
+        }
+    </script>
+</body>
+</html>

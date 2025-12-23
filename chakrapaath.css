@@ -1,0 +1,74 @@
+*{
+    margin: 0; padding: 0; box-sizing: border-box;
+}
+.con1{
+    width: 1200px; margin: auto;
+}
+
+.topimg{ 
+    width: 50%; height: 100%;
+}
+.middleimg{
+    width: 80%; height: 100%;
+}
+.bigthumb{
+    width: 850px; height: 500px;
+}
+.grid{
+    display: grid; 
+}
+.ji{
+     justify-items: center;
+}
+.flex{
+    display: flex; justify-content:center;
+}
+.ai{
+    align-items : center;
+}
+.jc{
+    justify-content: space-between;
+}
+.ul{
+    list-style-type: none;
+}
+.gap{
+    gap: 20px;
+}
+.p{
+    padding: 20px 0;
+}
+.con{ width: 1200px; margin: auto; display: grid; 
+          grid-template-columns: 2fr 1fr; gap: 20px;}
+
+.red{
+    color: #C42027;
+}
+.m{
+    margin: 20px;
+}
+.gtc{
+    grid-template-columns: 2fr 1fr;
+}
+.p10{
+    padding: 10px 0;
+}
+
+.aa ul{
+    list-style: none; margin: 40px;
+}
+
+ .aa ul li::before{ content: ''; width: 10px; height: 10px; border: 1px solid black; border-radius: 50%; position: absolute;
+        left: -18px; top: 0; background: #fff; z-index: 2;}
+
+
+.aa ul  li{ position: relative; border-bottom: 1px solid grey; padding-bottom: 10px;}
+
+.aa ul li::after{ content: ''; width: 2px; height: 100%;
+     background: #000; position: absolute; left: -15px; top: 0;}
+
+.aa ul li:first-child::before{ background: #000;}
+
+.fill{
+    fill
+}

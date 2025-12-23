@@ -1,0 +1,104 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+body{
+     font-family: "Inter", sans-serif;
+}
+
+*{
+    padding: 0; margin: 0; box-sizing: border-box;
+}
+
+.gap{
+    gap: 20px;
+}
+
+.jc{
+    justify-content: space-between;
+}
+
+.ai{
+    align-items: center;
+}
+
+.p{
+    padding: 15px 0;
+}
+
+.container{
+    margin: auto; width: 1200px;
+}
+
+ul{
+   list-style: none; /* text-decoration: none; */
+}
+
+a{
+    text-decoration: none;
+}
+ .flex{
+    display: flex;
+ }
+
+ .top{
+    background: darkgreen; color: white;
+ }
+
+  .top1{
+    background: green; color: white;
+ }
+
+
+ .wrap{
+    flex-wrap: wrap;
+ }
+
+ .box{
+    width: 30%;
+    box-shadow: 0 0 3px 3px white; 
+    padding: 20px;
+ }
+
+ .box img {
+    width: 100%;
+ }
+
+ .o{
+    overflow: hidden;
+ }
+
+ i {
+    color: white;  /* yo i katai use vako cha */
+ }/* yo i icon ma use vako rayecha */
+
+ .bottom{
+    background: green; color: white;
+ }
+
+ .content{
+    width: 70%;
+ }
+
+ h2{
+    color: green;
+ }
+.green{
+    background: green; padding: 20px; color: white;
+}
+.aside{
+    width: 30%;
+}
+.aside img{
+    padding: 20px 0;
+}
+.white{
+    margin: 30px 0;
+}
+.w{
+    width: 100%;
+    padding: 10px;
+}
+.green li{
+    line-height: 30px;
+}
+.footer icon{
+    
+}

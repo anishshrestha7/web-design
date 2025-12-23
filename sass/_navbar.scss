@@ -1,0 +1,14 @@
+ul{
+    list-style: none;
+    li
+    {
+        display: inline;
+        a{
+            color: orange;
+            &:hover
+            {
+                text-decoration: underline;
+            }
+        }
+    }
+}

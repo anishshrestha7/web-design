@@ -1,0 +1,10 @@
+*{ padding: 0; margin: 0; box-sizing: border-box;}
+ul{ list-style: none;}
+a{ text-decoration: none;}
+.container{
+     /* width: 1200px;   justify-content: center; */
+}
+nav {color: white; background: lightpink;
+     padding: 20px 25px; display: flex; justify-content: space-between; }
+nav ul{ display: flex; gap: 20px; }
+nav h3{ }

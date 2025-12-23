@@ -1,0 +1,32 @@
+@mixin res()
+{
+    @media(max-width: 650px)
+    {
+        @content;
+    }
+}
+
+.box
+{
+    border: 2px solid black; padding: 40px;
+    @include res { background: khaki;}
+}
+
+
+@mixin flex($j)
+{
+    display: flex;
+    justify-content: $j;
+}
+.con{ @include flex(start);
+    @include res{ justify-content: end;}
+}
+       
+.con1{ @include flex(end);
+     @include res{ justify-content: center;}
+}
+       
+.con2{ @include flex(center);
+     @include res { justify-content: start;}
+}
+       

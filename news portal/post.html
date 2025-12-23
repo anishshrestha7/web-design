@@ -1,0 +1,87 @@
+<!doctype html>
+<html>
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body class=" flex bg-gray-100 justify-center h-[100vh]">
+
+    <aside class="w-64 bg-white shadow-md">
+        <h3 class="p-3 text-2xl font-bold">Dashboard</h3>
+        <hr class="bg-slate-400 border-gray-400">
+        <a href="category.html" class="block px-4 py-2 hover:bg-gray-200"> category</a>
+        <a href="post.html" class="block px-4 py-2 hover:bg-gray-200"> post</a>
+        <a href="index.html" class="block px-4 py-2 hover:bg-gray-200"> logout</a>
+    </aside>
+    <main class="flex-1 p-5">
+
+        <div class="bg-white p-5 shadow">
+            <h3 class="text-3xl font-bold">Add News</h3>
+            <form class="my-3">
+                <div class="mb-3">
+                    title
+                </div>
+                <input class="border w-full p-2 border-gray-500 rounded" placeholder="enter category name">
+                <div class="mb-3">
+                    images
+                </div>
+                <input type="file" class="border w-full p-2 border-gray-500 rounded" placeholder="enter category name">
+                <div class="mb-3">
+                    description
+                </div>
+               <textarea class="border h-32 w-full border-gray-400" name="" id=""></textarea>
+                <div>
+                    <select class="w-full my-3 p-3 border-gray-400 border" name="">
+                        <option>category</option>
+                        <option>category</option>
+                        <option>category</option>
+                        <option>category</option>
+                        <option>category</option>
+                        <option>category</option>
+                    </select>
+                </div>
+
+               <button type="submit" class="p-3 bg-blue-400 rounded hover:bg-blue-700 text-white">submit</button>
+            </form>
+            <table class="w-full table-auto border-collapse">
+                <tr class="bg-gray-300 text-left">
+                    <th>S.No</th>
+                    <th>Category Name</th>
+                    <th> Action</th>
+                </tr>
+
+                <tbody>
+                    <!-- Example Row 1 -->
+                    <tr>
+                        <td class="px-4 py-2 border">1</td>
+                        <td class="px-4 py-2 border">Sports</td>
+                        <td class="px-4 py-2 border">
+                            <button
+                                class="bg-green-600 text-white px-3 py-1 rounded hover:bg-green-700 mr-2">Edit</button>
+                            <button class="bg-red-600 text-white px-3 py-1 rounded hover:bg-red-700">Delete</button>
+                        </td>
+                    </tr>
+
+                    <!-- Example Row 2 -->
+                    <tr>
+                        <td class="px-4 py-2 border">2</td>
+                        <td class="px-4 py-2 border">Technology</td>
+                        <td class="px-4 py-2 border">
+                            <button
+                                class="bg-green-600 text-white px-3 py-1 rounded hover:bg-green-700 mr-2">Edit</button>
+                            <button class="bg-red-600 text-white px-3 py-1 rounded hover:bg-red-700">Delete</button>
+                        </td>
+                    </tr>
+
+                    <!-- Add dynamic rows as needed -->
+
+                </tbody>
+            </table>
+        </div>
+    </main>
+</body>
+
+</html>

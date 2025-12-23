@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        h1{ width: 0; white-space: pre; overflow: hidden; border-right: 2px solid; animation: ff 5s steps(40,end) forwards,
+             blink .75s step-end infinite forwards;}
+        @keyframes ff{
+            0%{
+                width: 0;
+            }
+            100%{
+                width: 320px;
+            }
+        }
+        @keyframes blink {
+            0%{
+                border-right-color: red;
+            }
+            100%{
+                border-right-color: transparent;
+            }
+        }
+    </style>
+</head>
+<body>
+    <h1>this is typewriter effect.</h1>
+</body>
+</html>

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .box p:first-child{ background: green;}
+        .box p:last-child{ background: lightblue;}
+        .box p:nth-child(2), .box p:nth-child(4){ background: orange;}
+        .box p:nth-child(3), .box p:nth-child(5){ background: yellow;}
+        .box p:nth-child(even){ text-transform: uppercase;}
+        .box p:nth-child(odd) { text-decoration: underline;}
+
+        a:visited{ color: red;}
+        a:link{ color: aqua;}
+
+        a:hover{ color:orange}   a:active{ color:black}
+
+        :root{
+            --a: maroon;
+            --s: 400px;
+        }
+
+        h1{
+            background: var(--a);
+            width: var(--s);
+            height: var(--s);
+        }
+
+        input:required{ border: 1px solid red;}
+        input:disabled{ color: yellow;}
+        input:read-only{ background: pink;}
+        input:checked { width: 20px; height: 20px;}      
+   
+    </style>
+</head>
+<body>
+    <h3>form</h3>
+    <input type="text" name="" id="" required>
+    <input type="text" name=""  value="ok" disabled>
+    <input type="text" name="" value="ok" readonly>
+    <input type="checkbox" name="" id="">
+
+    <h1>hdfauhdoiahid</h1>
+
+    <h2>Anchor tag</h2>
+    <a href="https://fb.com">hello</a>  <a href="akjsbdjlasbda">hello</a>
+
+
+    <h2>pseudo classes</h2>
+    <div class="box">
+        <p>Lorem ipsum dolor sit amet.</p>
+        <p>Lorem ipsum dolor sit amet.</p>
+        <p>Lorem ipsum dolor sit amet.</p>
+        <p>Lorem ipsum dolor sit amet.</p>
+        <p>Lorem ipsum dolor sit amet.</p>
+        <p>Lorem ipsum dolor sit amet.</p>
+        </div>
+    
+</body>
+</html>

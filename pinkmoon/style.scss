@@ -1,0 +1,47 @@
+*{
+    margin: 0; padding: 0; box-sizing: border-box;
+}
+ul{
+    list-style: none
+}
+a{
+    text-decoration: none;
+}
+
+@mixin flex($j:start, $ai:start)
+{
+    display: flex;
+    justify-content: $j; align-items: $ai;
+}
+.con
+{
+    max-width: 1200px; margin: auto; padding: 10px;
+}
+.top
+{
+    background: pink;
+    @include flex(center, center)
+}
+header
+{
+    .con
+    {
+        @include flex(space-between,center );
+        ul
+        {
+            @include flex; gap: 20px;
+        }
+    }
+}
+
+.hero
+{
+    
+    background: lightgreen;
+    .con
+    {
+        @include flex(center,center );
+        height: 80vh; text-align: center;
+    }
+}
+

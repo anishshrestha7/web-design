@@ -1,0 +1,14 @@
+*{ 
+    margin: 0; padding: 0; box-sizing: border-box;
+}
+
+img {
+    width: 150px;
+    padding-left: 50px;
+}
+
+.header{
+    display: flex;
+    align-items: start;
+    justify-content: space-between;
+}

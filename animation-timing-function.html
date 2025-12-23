@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .box{ border: 2px solid #000; width: 100px; height: 100px; position: relative;
+        /* animation: name duration timing-function delay iteration-count fill-mode; */
+        animation: mm 5s forwards, blink 2s 6s infinite;
+        }
+        @keyframes mm {
+            from{ left: 0;}
+            to{ left: 500px;}
+        }
+        @keyframes blink{
+            0%{ opacity: 1;}
+            100%{ opacity: 0;}
+        }
+        .a{ animation-timing-function: ease;}  .b{ animation-timing-function: linear;}
+        .c{ animation-timing-function: ease-in;} .d{ animation-timing-function: ease-out;}
+        .e{ animation-timing-function: ease-in-out;} .f{ animation-timing-function: steps(5, end);}
+        .box123{ width: 100px; height: 100px; background: orange; animation: rr 3s infinite linear;}
+        @keyframes rr {
+            100%{ transform: rotate(360deg);}
+        }
+    </style>
+</head>
+<body>
+    <div class="box123"></div>
+    <div class="box a">ease</div>
+    <div class="box b">linear</div>
+    <div class="box c">ease-in</div>
+    <div class="box d">ease-out</div>
+    <div class="box e">ease-in-out</div>
+    <div class="box f">step</div>
+    
+</body>
+</html>

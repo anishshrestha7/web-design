@@ -1,0 +1,36 @@
+$brand:#FAE9E0;
+$size:100px;
+
+.box{
+    display: flex;
+    justify-content: space-between;
+    width: $size;
+    background: $brand;
+}
+
+@import 'navbar';
+
+@mixin flex($jc:space-between ,$ai:center)    // it is used more & similar to function
+{
+    display: flex;
+    justify-content: $jc;
+    align-items: $ai;
+}
+.border
+{
+    border: 2px solid black; padding: 30px/40px*100%;
+}
+.lbox
+{
+    @include flex(start, end);
+    @extend .border;
+}
+.rbox
+{
+    @include flex(end, start);
+}
+.mbox
+{
+    @include flex;
+    @extend .border;
+}

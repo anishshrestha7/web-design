@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .box{ width: 200px; height: 200px; background: yellow; position: absolute; animation-name: move; 
+            animation-duration: 3s; animation-iteration-count: infinite; animation-direction:normal ;}
+        @keyframes move {
+            0%{ left: 0; top: 0; background: #000;}
+            50%{ left: 200px; top: 200px; background: rgb(224, 39, 202);}
+             50%{ left: 400px; top: 400px; background: pink;}
+             75%{ left: 650px; top: 650px; background: rgb(5, 198, 150);}
+              100%{ left: 700px; top: 0; background: red;}
+        }
+        .box:hover{ animation-play-state: paused;}
+    </style>
+</head>
+<body>
+    <div class="box"></div>
+</body>
+</html>

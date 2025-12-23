@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /* .base{ position: relative; width: 500px;} */
+        .ball{width: 100px; height: 100px; border-radius: 50%; background: orange; position: absolute ; margin: 100px;
+        animation: mm 5s infinite linear;}
+        /* .base::after{ content: '';} */
+
+       @keyframes mm{ 
+        0%{ left: 0; top: 0; animation-timing-function:ease-in-out;}
+        20%{ left: 0; top: 200px; animation-timing-function: ease-in;}
+        25%{ left: 0; top: 80px; animation-timing-function: ease-out;}
+        40%{ left: 40px; top: 200px; animation-timing-function: ease-in;}
+        45%{ left: 40px; top: 50px; animation-timing-function: ease-out;}
+        60%{ left: 80px; top: 200px; animation-timing-function: ease-in;}
+        65%{ left: 80px; top: 25px; animation-timing-function: ease-out;}
+        80%{ left: 120px; top: 200px; animation-timing-function: ease-in;}
+        85%{ left: 120px; top: 15px; animation-timing-function: ease-out;}
+        95%{ left: 150px; top: 200px;animation-timing-function: ease-in;}
+        100%{ left: 150px; top: 0px; animation-timing-function: ease-out;}
+       }
+    </style>
+</head>
+<body>
+    <div class="base">
+        <div class="ball"></div>
+    </div>
+</body>
+</html>
